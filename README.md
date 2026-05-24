@@ -82,6 +82,23 @@ Install dependencies:
 pip install -r requirements.txt
 ```
 
+## Streamlit Community Cloud Deployment
+
+If dependency installation fails on Streamlit Community Cloud with packages like
+Pillow, NumPy, SciPy, or Matplotlib building from source, check the Python
+version selected for the app.
+
+Recommended deployment settings:
+
+- Main file path: `app.py`
+- Python version: `3.12`
+- Dependency file: `requirements.txt`
+
+Streamlit Community Cloud sets the Python version from the app's deployment
+settings, not from `requirements.txt`. If the app is already deployed with the
+wrong Python version, delete and redeploy the app, then choose Python `3.12` in
+Advanced settings before deploying.
+
 ## Run the App
 
 ```bash
